@@ -6,7 +6,7 @@ Offline desktop viewer for Gmail Takeout MBOX archives. Requires Windows and Pyt
 
 1. Extract this folder.
 2. Open PowerShell in this folder.
-3. Run `py -m pip install -r requirements.txt`.
+3. Run `python -m pip install -r requirements.txt`.
 4. Double-click `run_viewer.bat`. If a `.venv` folder exists alongside the script, the launcher automatically uses it; otherwise it uses the Python launcher.
 
 If you already installed dependencies in `.venv` for v1.0, copy that `.venv` folder into the extracted v1.3 project directory, or recreate it there and install requirements.
